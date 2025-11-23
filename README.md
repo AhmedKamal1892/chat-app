@@ -40,7 +40,6 @@ Firebase Authentication
 
 Cloud Firestore
 
-Provider / Riverpod (optional, depending on what you used)
 
 📱 Screens
 
